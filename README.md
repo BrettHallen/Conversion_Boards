@@ -5,7 +5,8 @@ Various boards to convert from one chip to another.  Unless stated otherwise, th
 A breakout board for the 5-pin DIN plug on this tri-voltage Mean Well PSU.<br>
 
 ## Logic Analyser Breakouts
-Breakout boards to simplify connecting various ICs to a logic analyser via Dupoint-style wires:
+Breakout boards to simplify connecting various ICs to a logic analyser via Dupoint-style wires.  Mostly self-explanatory ... the JEDEC one is for 62256 RAM and 27256/27512 ROMs.<br>
+
 - [MOS 6502](/6502_Logic_Analyser_Breakout)
 - [MOS 6510](/6510_Logic_Analyser_Breakout)
 - [Intel 8080](/8080_Logic_Analyser_Breakout)
@@ -13,6 +14,7 @@ Breakout boards to simplify connecting various ICs to a logic analyser via Dupoi
 - [Zilog Z80](/Z80_Logic_Analyser_Breakout)
 - [Generic 40-pin](/Logic_Analyser_Breakout_40pin)
 - [DIP-16 breakout](/DIP-16_Breakout)
+- [JEDEC Breakout](/JEDEC_Logic_Analyser_Breakout)
 
 YouTube Videos:
 - [Intel 8080](https://youtu.be/iMYuRV3rcPI)

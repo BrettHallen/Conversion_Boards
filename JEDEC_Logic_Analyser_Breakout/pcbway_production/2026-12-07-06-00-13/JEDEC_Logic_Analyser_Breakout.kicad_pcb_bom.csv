@@ -1,0 +1,5 @@
+﻿Designator,Quantity,Value,Footprint,Package,MPN,DNP,Mount_Type,Description,KiLib_Generator
+J1,1,Plug,DIP-28_W15.24mm_Socket,,,,tht,"Generic connector, double row, 02x14, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)",package/DIP/legacy
+J2,1,Socket,DIP-28_W15.24mm_Socket,,,,tht,"Generic connector, double row, 02x14, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)",package/DIP/legacy
+J3,1,Breakout Left,PinHeader_2x14_P2.54mm_Vertical,,,,tht,"Generic connector, double row, 02x14, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)",connector/pin_header_socket
+J4,1,Breakout Right,PinHeader_2x14_P2.54mm_Vertical,,,,tht,"Generic connector, double row, 02x14, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)",connector/pin_header_socket

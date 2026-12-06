@@ -1,0 +1,5 @@
+﻿pos_x,pos_y,rotation,side,designator,mpn,pack,footprint,value,mount_type
+134.62,-78.74,0.0,top,J1,,,DIP-28_W15.24mm_Socket,Plug,tht
+137.16,-78.74,0.0,top,J2,,,DIP-28_W15.24mm_Socket,Socket,tht
+127.0,-78.74,0.0,top,J3,,,PinHeader_2x14_P2.54mm_Vertical,Breakout Left,tht
+157.48,-78.74,0.0,top,J4,,,PinHeader_2x14_P2.54mm_Vertical,Breakout Right,tht
